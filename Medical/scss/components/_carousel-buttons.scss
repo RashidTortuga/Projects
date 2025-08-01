@@ -1,0 +1,26 @@
+.carousel-arrow {
+  display: flex;
+  fill: var(--color-brand-black);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: transparent;
+  padding: 12px;
+  cursor: pointer;
+  border: 1px solid var(--color-brand-black);
+  transform: rotate(360deg);
+  display: none;
+
+  @media screen and (min-width: 1280px) {
+    display: flex;
+  }
+}
+.carousel-arrow.next {
+  transform: rotate(180deg);
+}
+.carousel-arrow:hover {
+  border: 1px solid white;
+  background-color: #2b7fff;
+  fill: var(--color-secondary-white);
+}

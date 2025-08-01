@@ -1,0 +1,159 @@
+.reincarnation-section {
+  position: relative;
+  align-self: start;
+  margin-bottom: 100px;
+  @media screen and (min-width: 1280px) {
+    justify-content: center;
+    display: flex;
+    padding: 0 100px;
+    
+  }
+
+  &__title {
+    text-align: start;
+    font-weight: 700;
+    font-size: 32px;
+    @media screen and (min-width: 1280px) {
+      font-weight: 700;
+      font-size: 64px;
+      margin: 0;
+      padding: 0;
+    }
+  }
+  &__content {
+    @media screen and (min-width: 1280px) {
+      // display: inline-grid;
+      align-items: start;
+      gap: 40px;
+      max-width: 730px;
+    }
+    text-align: start;
+  }
+  &__text {
+    margin-bottom: 20px;
+    @media screen and (min-width: 1280px){
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 1.7;
+    }
+   
+  }
+  &__images {
+    display: none;
+    @media screen and (min-width: 1280px) {
+      display: block;
+    }
+  }
+  &__woman-before {
+    display: block;
+    margin-bottom: 40px;
+    border-radius: 50%;
+  }
+  &__woman-after {
+    display: block;
+    margin-left: 200px;
+    border-radius: 50%;
+  }
+
+  &__star-1 {
+    display: none;
+    @media screen and (min-width: 1280px) {
+      display: block;
+      position: absolute;
+      right: 300px;
+      top: 40px;
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__star-2 {
+    display: none;
+
+    @media screen and (min-width: 1280px) {
+      display: block;
+      position: absolute;
+      right: 350px;
+      top: 220px;
+      width: 16px;
+      height: 16px;
+      fill: var(--color-normal-gray);
+    }
+  }
+  &__star-3 {
+    position: absolute;
+    align-items: end;
+    right: 20px;
+    top: 335px;
+    width: 64px;
+    height: 64px;
+    fill: var(--color-brand-black);
+    @media screen and (min-width: 1280px) {
+      right: 650px;
+      top: 335px;
+    }
+  }
+  &__star-1:hover {
+    -webkit-animation: spin 2s linear infinite;
+    -moz-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+  }
+  @-moz-keyframes spin {
+    100% {
+      -moz-transform: rotate(360deg);
+    }
+  }
+  @-webkit-keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+    }
+  }
+  @keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+      transform: rotate(360deg);
+    }
+  }
+  &__star-2:hover {
+    -webkit-animation: spin 2s linear infinite;
+    -moz-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+  }
+  @-moz-keyframes spin {
+    100% {
+      -moz-transform: rotate(360deg);
+    }
+  }
+  @-webkit-keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+    }
+  }
+  @keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+      transform: rotate(360deg);
+    }
+  }
+  &__star-3:hover {
+    -webkit-animation: spin 2s linear infinite;
+    -moz-animation: spin 2s linear infinite;
+    animation: spin 2s linear infinite;
+  }
+  @-moz-keyframes spin {
+    100% {
+      -moz-transform: rotate(360deg);
+    }
+  }
+  @-webkit-keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+    }
+  }
+  @keyframes spin {
+    100% {
+      -webkit-transform: rotate(360deg);
+      transform: rotate(360deg);
+    }
+  }
+}

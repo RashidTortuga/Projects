@@ -1,0 +1,72 @@
+.header {
+
+  position: absolute;
+  width: 100%;
+  z-index: 1;
+  @media screen and (min-width: 1280px) {
+    justify-content: space-between;
+    gap: 40px;
+    padding: 32px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.25);
+    
+  }
+
+  &__nav {
+    justify-content: space-between;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+  &__logo {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1;
+    text-transform: capitalize;
+    color: var(--color-brand-blue);
+    font-family: "Roboto Bold";
+    @media screen and (min-width: 1280px) {
+      font-size: 22px;
+    }
+  }
+
+  &__menu {
+    display: none;
+
+    @media screen and (min-width: 1280px) {
+      display: flex;
+      gap: 56px;
+      flex-grow: 1;
+      justify-content: center;
+    }
+  }
+
+  &__icons {
+    display: none;
+
+    @media screen and (min-width: 1280px) {
+      display: flex;
+      width: 32px;
+      height: 32px;
+    }
+  }
+  &__icons:hover {
+    cursor: pointer;
+    fill: var(--color-secondary-white);
+  }
+  &__mobile-menu {
+    display: flex;
+    width: 20px;
+    height: 14px;
+    fill: white;
+    cursor: pointer;
+    @media screen and (min-width: 1280px) {
+      display: none;
+    
+    }
+  }
+}

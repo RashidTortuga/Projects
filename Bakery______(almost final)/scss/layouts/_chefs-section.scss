@@ -1,0 +1,52 @@
+.chefs-section {
+  &__title {
+    position: relative;
+    text-align: center;
+    margin: 0 auto 24px;
+    font-size: 32px;
+
+    @media screen and (min-width: $bp-desktop){
+      font-size: 64px;
+      margin-bottom: 80px;
+    }
+    
+
+    &::before,
+    &::after {
+      display: none;
+      @media screen and (min-width: $bp-desktop) {
+        position: absolute;
+        bottom: 24px;
+        width: 352px;
+        border: 2px solid var(--color-secondary-light);
+        content: "";
+        display: block;
+      }
+    }
+
+    &::before {
+      left: 0;
+    }
+
+    &::after {
+      right: 0;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 30px;
+    flex-direction: column;
+    @media screen and (min-width: $bp-desktop) {
+      flex-direction: row;
+      flex-basis: calc((100% - 30px) / 2);
+    }
+  }
+
+  &__item {
+    @media screen and (min-width: $bp-desktop) {
+      flex-basis: calc((100% - 30px) / 2);
+    }
+  }
+}

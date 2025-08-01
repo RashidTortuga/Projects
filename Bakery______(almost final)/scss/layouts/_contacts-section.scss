@@ -1,0 +1,40 @@
+.contact-section {
+  padding: 96px;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    @media screen and (min-width: $bp-desktop){
+      flex-direction: row;
+      gap: 32px;
+    }
+  }
+  &__form-field {
+    margin-bottom: 24px;
+  }
+
+  &__title {
+    max-width: 600px;
+    font-size: 64px;
+    margin-bottom: 16px;
+  }
+  &__map {
+   margin: 0 -24px;
+    height: 175px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 16px;
+    @media screen and (min-width: $bp-desktop){
+      margin: auto;
+      width: 600px;
+    height: 595px;
+    }
+
+  }
+  &__button {
+    display: block;
+    margin: 0 auto 16px;
+  }
+}
+

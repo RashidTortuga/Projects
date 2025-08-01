@@ -1,0 +1,9 @@
+.nav-item {
+    transition: 0.3s;
+  }
+  .nav-item:hover {
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+    color: var(--color-brand-blue);
+  }

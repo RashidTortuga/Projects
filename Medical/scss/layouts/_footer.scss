@@ -1,0 +1,81 @@
+.footer{
+    background-image: url(/images/footer-background.png);
+    background-color: var(--color-brand-black);
+    color: #ffffff;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    width: 100%;
+    
+    &__li {
+      transition: 0.2s;
+    }
+    &__:after, 
+    &__:before {
+      position: absolute;
+      content: "";
+      bottom: 0;
+      background-repeat: no-repeat;
+    }
+    
+    &__:after {
+      width: 245px;
+      height: 150px;
+      background-image: url(/images/footer-image.png);
+      right: 0;
+    }
+    &__container {
+      padding: 56px 100px;
+      display: flex;
+      font-size: 16px;
+      justify-content: space-around;
+      gap: 186px;
+      max-width: 1500px;
+      margin: 0 auto;
+    }
+    &__logo {
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 1;
+      text-transform: capitalize;
+      font-family: "Roboto Bold";
+      cursor: pointer;
+      color: var(--color-brand-blue);
+      transition: 0.2s;
+    }
+    &__logo:hover {
+      color: var(--color-secondary-white);
+    }
+    &__menu,
+    &__wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 205px;
+      cursor: pointer;
+      color: var(--color-secondary-white);
+      transition: 0.2s;
+    }
+    &__menu li:hover,
+    &__wrapper svg:hover {
+      color: var(--color-brand-blue);
+      fill: var(--color-brand-blue);
+    }
+    
+    &__icons {
+      display: flex;
+      gap: 24px;
+    }
+    &__icon {
+      width: 32px;
+      height: 32px;
+      fill: #ffffff;
+      cursor: pointer;
+    }
+    &__copyright {
+      font-weight: 400;
+      font-size: 13px;
+    }
+  }
+  
